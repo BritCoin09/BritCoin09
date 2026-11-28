@@ -17,7 +17,7 @@ I blend analytical thinking with clean design, clear reasoning, and intentional 
 Python, SQL, Pandas, NumPy, Scikit‑learn, Streamlit, Time Series Forecasting (Prophet, ARIMA), Environmental & Agricultural Data Modeling, NLP (TF‑IDF, LightGBM), Matplotlib, Seaborn, Jupyter, Git/GitHub
 
 
-## ✨ Projects I'm Proud Of
+## ✨ Featured Projects
 - **🌱 Sustainable Fertilizer Optimization App** - Interactive Streamlit application for exploring crop yield, fertilizer efficiency, and sustainability tradeoffs using FAOSTAT-based modeling.
 - **🐝 Bee & Flower Pollination Dataset** (Self‑Created) — Environmental Data Collection + EDA + Visualization (2026)
 - **💚 Gut Health & Probiotics Trend Predictor** — Google Trends + Prophet Forecasting (2026)
